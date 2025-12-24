@@ -1,0 +1,32 @@
+## Interface: 11507, 40402, 110002
+
+## Author: StormFX
+## Title: Masque: Sentinel
+## Version: 1.0.0
+
+## Dependencies: Masque
+## IconTexture: Interface\AddOns\Masque_Sentinel\Textures\Icon
+
+## Notes: Sentinel skin for Masque.
+## Notes-deDE: Sentinel-Skin für Masque.
+## Notes-esMX: Skin Sentinel para Masque.
+## Notes-esES: Skin Sentinel para Masque.
+## Notes-frFR: Skin de Sentinel pour Masque.
+## Notes-itIT: Skin Sentinel per Masque.
+## Notes-ruRU: Скин Sentinel для Masque.
+## Notes-zhTW: Masque的Sentinel皮膚。
+
+## X-Category: Interface Enhancements
+## X-Credits: Zeal, Sentinel
+## X-Discord: 
+## X-Website: 
+
+## X-Curse-Project-ID: 
+## X-Wago-ID: 
+## X-WoWI-ID: 
+
+# Locales
+Locales.lua
+
+# Skins
+Skins.lua
